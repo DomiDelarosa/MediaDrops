@@ -1,0 +1,77 @@
+# ==========================
+# .NET
+# ==========================
+
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Test Results
+TestResults/
+*.trx
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Publish output
+publish/
+
+# Coverage
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# Dotnet tools
+.dotnet/
+
+# Local settings
+appsettings.Development.json
+
+# Secrets
+secrets.json
+
+# JetBrains
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Generated files
+Generated/
+
+# SQLite (si usas una BD local)
+*.db
+*.sqlite
+*.sqlite3
+
+# yt-dlp y ffmpeg (si quieres ignorarlos)
+# tools/
+# yt-dlp.exe
+# ffmpeg.exe
