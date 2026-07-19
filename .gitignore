@@ -71,7 +71,5 @@ Generated/
 *.sqlite
 *.sqlite3
 
-# yt-dlp y ffmpeg (si quieres ignorarlos)
-# tools/
-# yt-dlp.exe
-# ffmpeg.exe
+# yt-dlp y ffmpeg
+Tools/*.exe
