@@ -22,6 +22,13 @@ namespace MediaDrops.Services
              arguments);
       }
 
+      public async Task<(int ExitCode, string Output, string Error)> UpdateAsync()
+      {
+         return await _processService.ExecuteAsync(
+             _settings.YtDlpPath,
+             "-U");
+      }
+
       private string BuildArguments(Download download)
       {
          return $"\"{download.URL}\"";
